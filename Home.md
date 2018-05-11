@@ -8,9 +8,10 @@
 * (tests: potentially check with ffprobe)
 
 3. Extract and Rotate frames
-* ffmpeg commands
-* test: ffprobe counts == # of images in output
-* data folder with output
+* ffmpeg commands (currently bash script calls python -- maybe consolidate?)
+* test: ffprobe counts == # of images in output (create tests folder)
+* data folder with output (this will probably have to be specified with link to $PI_SCRATCH, too big a folder)
+* also pull a frame and check if needs to be rotated
 
 4. Run MTCNN 
 * mtcnn library, bash script to run, specify output, etc
