@@ -1,10 +1,11 @@
 1. Move data to Sherlock
 * rsync command
-* test: size on server == size on sherlock, maybe frames
+* test: size on server == size on sherlock, maybe frames (?)
 
 2. Extract frame times / timestamps
-* show_frames / ffprobe commands
-* test: do they agree with one another
+* use show_frames to extract all frames and their timings (data/raw)
+* parse text files into csv with frame + timing (inside data/parsed)
+* (tests: potentially check with ffprobe)
 
 3. Extract and Rotate frames
 * ffmpeg commands
